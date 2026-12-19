@@ -1,0 +1,18 @@
+name: StroyControl
+options:
+  bundleIdPrefix: ru.stroycontrol
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  StroyControl:
+    type: application
+    platform: iOS
+    sources:
+      - StroyControl
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ru.stroycontrol.app
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: STROY CONTROL
